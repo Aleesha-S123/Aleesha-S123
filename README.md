@@ -5,6 +5,7 @@ I'm a third-year Computer Science Engineering student passionate about building 
 I enjoy exploring the intersection of Artificial Intelligence and Software Engineering, turning ideas into practical projects, and continuously learning new technologies.
 
 *** About Me ***
+
 Third-year B.Tech Computer Science student.
 
 Interested in Artificial Intelligence and Machine Learning.
