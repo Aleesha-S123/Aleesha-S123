@@ -34,23 +34,33 @@ React
 *** AI / Machine Learning ***
 
 Machine Learning fundamentals
+
 Python for AI/ML
+
 Large Language Models (Learning)
+
 AI Agents (Learning)
 
 ***Tools***
 
 Git & GitHub
+
 VS Code
+
 FastAPI
 
 *** Currently Learning ***
 
 Machine Learning and Deep Learning
+
 Transformer Architecture and LLMs
+
 AI Agent Architecture
+
 Backend Development and API Design
+
 Data Structures and Algorithms
+
 Software Engineering Principles
 
 
