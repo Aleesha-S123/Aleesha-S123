@@ -18,7 +18,6 @@ Focused on strengthening my programming, problem-solving and engineering skills.
 
 Goal: Build meaningful technology through continuous learning and experimentation.
 
-*** Technologies & Tools ***
 
 ** Programming Languages **
 
