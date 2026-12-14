@@ -4,7 +4,7 @@ AI/ML Enthusiast | Software Developer
 I'm a third-year Computer Science Engineering student passionate about building intelligent applications and developing software that solves real-world problems.
 I enjoy exploring the intersection of Artificial Intelligence and Software Engineering, turning ideas into practical projects, and continuously learning new technologies.
 
-***About Me***
+*** About Me ***
 Third-year B.Tech Computer Science student.
 
 Interested in Artificial Intelligence and Machine Learning.
@@ -17,9 +17,9 @@ Focused on strengthening my programming, problem-solving and engineering skills.
 
 Goal: Build meaningful technology through continuous learning and experimentation.
 
-***Technologies & Tools***
+*** Technologies & Tools ***
 
-**Programming Languages**
+** Programming Languages **
 
 Python
 Java
@@ -31,7 +31,7 @@ CSS
 JavaScript
 React
 
-***AI / Machine Learning***
+*** AI / Machine Learning ***
 
 Machine Learning fundamentals
 Python for AI/ML
@@ -44,7 +44,7 @@ Git & GitHub
 VS Code
 FastAPI
 
-***Currently Learning***
+*** Currently Learning ***
 
 Machine Learning and Deep Learning
 Transformer Architecture and LLMs
@@ -54,7 +54,7 @@ Data Structures and Algorithms
 Software Engineering Principles
 
 
-***What I Believe***
+*** What I Believe ***
 
 Great technology starts with curiosity, grows through experimentation, and creates impact through thoughtful engineering.
 
